@@ -1,0 +1,6 @@
+{
+  "name": "Seçim Arenası",
+  "description": "6 kategoride 1200+ görselli Turnuva, O mu Bu mu, Kör Sıralama, Tier List ve 2-6 kişilik Açık Arttırma VS platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
